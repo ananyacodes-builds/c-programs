@@ -145,6 +145,9 @@ Building My Programming Portfolio| 🔄
 
 - More C programming projects
 - Data Structures and Algorithms
+
+learning linked list
+
 - Competitive Programming
 - Real-world problem solving
 
