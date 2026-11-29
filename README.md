@@ -152,3 +152,4 @@ learning linked list
 - Real-world problem solving
 
 Small steps every day lead to big improvements! 🌱
+I learned bubble sort today
