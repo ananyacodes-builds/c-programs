@@ -147,6 +147,7 @@ Building My Programming Portfolio| 🔄
 - Data Structures and Algorithms
 
 learning linked list
+learning 2D arrays
 
 - Competitive Programming
 - Real-world problem solving
