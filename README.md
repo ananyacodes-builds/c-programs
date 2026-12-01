@@ -140,6 +140,7 @@ Building My Programming Portfolio| 🔄
 - Learn from mistakes.
 - Improve one program at a time.
 - learning python also
+- started learning C++
 
 🔮 What's Next?
 
