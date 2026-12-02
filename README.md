@@ -141,6 +141,7 @@ Building My Programming Portfolio| 🔄
 - Improve one program at a time.
 - learning python also
 - started learning C++
+- learning python for AI/ML
 
 🔮 What's Next?
 
