@@ -147,6 +147,7 @@ Building My Programming Portfolio| 🔄
 
 - More C programming projects
 - Data Structures and Algorithms
+- mastering structure
 
 learning linked list
 learning 2D arrays
