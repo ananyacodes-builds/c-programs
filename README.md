@@ -142,6 +142,7 @@ Building My Programming Portfolio| 🔄
 - learning python also
 - started learning C++
 - learning python for AI/ML
+- participating in contest of codeforces
 
 🔮 What's Next?
 
