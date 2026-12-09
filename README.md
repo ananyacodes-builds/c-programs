@@ -150,6 +150,7 @@ started learning git hub
 - Data Structures and Algorithms
 - mastering structure
 - learning binary search
+- solving leetcode
 
 learning linked list
 learning 2D arrays
