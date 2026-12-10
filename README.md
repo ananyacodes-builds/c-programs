@@ -151,6 +151,7 @@ started learning git hub
 - mastering structure
 - learning binary search
 - solving leetcode
+- day 1 of learning C++
 
 learning linked list
 learning 2D arrays
