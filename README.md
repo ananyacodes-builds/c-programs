@@ -153,6 +153,7 @@ started learning git hub
 - solving leetcode
 - day 1 of learning C++
 - started learning OOPS
+- working on web development
 
 learning linked list
 learning 2D arrays
