@@ -112,6 +112,7 @@ practice and projects.
 - Functions
 - Pointers
 - Data Structures and Algorithms
+- python
 
 ## Goal
 
