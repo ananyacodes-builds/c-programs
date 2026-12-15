@@ -145,6 +145,7 @@ Building My Programming Portfolio| 🔄
 - learning python for AI/ML
 - participating in contest of codeforces
 started learning git hub
+started learning JAVA
 🔮 What's Next?
 
 - More C programming projects
