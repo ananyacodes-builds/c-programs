@@ -146,6 +146,7 @@ Building My Programming Portfolio| 🔄
 - participating in contest of codeforces
 started learning git hub
 started learning JAVA
+started learning constructors
 🔮 What's Next?
 
 - More C programming projects
