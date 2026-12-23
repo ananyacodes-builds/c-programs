@@ -147,6 +147,7 @@ Building My Programming Portfolio| 🔄
 started learning git hub
 started learning JAVA
 started learning constructors
+making python projects
 🔮 What's Next?
 
 - More C programming projects
