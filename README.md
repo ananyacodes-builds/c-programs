@@ -148,6 +148,7 @@ started learning git hub
 started learning JAVA
 started learning constructors
 making python projects
+learning python advance
 🔮 What's Next?
 
 - More C programming projects
