@@ -149,6 +149,7 @@ started learning JAVA
 started learning constructors
 making python projects
 learning python advance
+learning java basics
 🔮 What's Next?
 
 - More C programming projects
